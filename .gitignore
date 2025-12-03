@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+client/dist/
+.env
+*.db
+uploads/*
+!uploads/.gitkeep
+.DS_Store

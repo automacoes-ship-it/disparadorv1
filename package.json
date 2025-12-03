@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-disparo",
+  "version": "2.0.0",
+  "description": "Sistema de disparo em massa para WhatsApp via Uazapi - Multi-tenant SaaS",
+  "scripts": {
+    "dev": "node server.js & cd client && npm run dev",
+    "server": "node server.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "NODE_ENV=production node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.0",
+    "papaparse": "^5.4.1",
+    "sql.js": "^1.10.3",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
